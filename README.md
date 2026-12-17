@@ -974,6 +974,10 @@ Cross-cutting reasoning/action coupling and System 1/System 2 designs are listed
 #### Safe Planning, Verification and Failure Recovery
 
 Methods that assess risks, verify execution, and trigger corrective planning or recovery. Failure-recovery benchmarks are listed under [Infrastructure and Benchmarks](#infrastructure-and-benchmarks).
+- The Peak Attracts Hypocritical Allegiance, While Dusk Witnesses Devout Believers — *Shows how contact dynamics can reverse the value of verifier-guided search over direct robot commands and uses KUN to certify a search budget or abstain.*
+  <a href="https://doi.org/10.5281/zenodo.25214329"><img src="https://img.shields.io/badge/zenodo-25214329-silver" alt="Paper"></a>
+  <a href="https://github.com/mikamikasuki/The-Peak-attracts-hypocritical-allegiance-while-Dusk-witnesses-devout-believers"><img src="https://img.shields.io/badge/-github-teal?logo=github" alt="github"></a>
+
 - VoiceGuard: An Audio-Native LLM-VLA Pipeline for Wheelchair-Mounted Assistive Manipulation — *Separates spoken intent from execution through on-device wake/stop detection, an audio-native LLM, structured request validation, and a SmolVLA policy on a wheelchair-mounted SO-101 arm; preliminary tests cover 60 voice requests, 20 deliveries, and 20 stop commands.*
   <a href="https://arxiv.org/abs/2611.19984"><img src="https://img.shields.io/badge/arxiv-2611.19984-silver" alt="Paper"></a>
 
