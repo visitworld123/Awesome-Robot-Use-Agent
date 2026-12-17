@@ -608,6 +608,10 @@ Related system-level memory and learning mechanisms: [PhyAgentOS, ABot-Claw, and
 
 ### Embodied Agent Operating Systems and Runtimes
 
+- Just Because You're Too Late: How Physics Shapes the Value of Information in Streaming Robot-Use Agents — *Models how ongoing motion changes which goals remain reachable when a streamed correction arrives. The companion code provides a physical-choice-tree solver, replayable handoff traces and MuJoCo manipulation experiments.*
+  <a href="https://doi.org/10.5281/zenodo.25306657"><img src="https://img.shields.io/badge/zenodo-25306657-silver" alt="Paper"></a>
+  <a href="https://github.com/mikamikasuki/StreamingRUA"><img src="https://img.shields.io/badge/-github-teal?logo=github" alt="github"></a>
+
 - X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot — *X-Navarch decomposes language instructions and coordinates learned MELIOR navigation with explicit target-approach and obstacle-avoidance skills; demonstrates an approximately 100-metre indoor-to-outdoor humanoid mission after deployment-site digital-twin adaptation, with LiDAR and odometry supporting low-level control.*
   <a href="https://arxiv.org/abs/2611.17598"><img src="https://img.shields.io/badge/arxiv-2611.17598-silver" alt="Paper"></a>
 
