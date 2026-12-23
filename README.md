@@ -34,6 +34,14 @@ Inspired by Phillip Isola's [Robot-Use Agents](https://web.mit.edu/phillipi/www/
 
 General-purpose models operating robots through reusable harnesses, tools, and visual interfaces.
 
+- Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents — *Datum uses scripts in LIBERO to generate both the reasoning and the motion commands for each step. With supervised fine-tuning alone, the 4B model reaches 74.3% on LIBERO and transfers zero-shot to pick-and-place on a real robot. Online RL raises LIBERO success to 80.6%.*
+  <a href="https://arxiv.org/abs/2612.35146"><img src="https://img.shields.io/badge/arxiv-2612.35146-silver" alt="Paper"></a>
+  <a href="https://bennidict23.github.io/Datum-4B/"><img src="https://img.shields.io/badge/-project-blue" alt="Project"></a>
+  <a href="https://github.com/bennidict23/Datum-4B"><img src="https://img.shields.io/badge/-github-teal?logo=github" alt="github"></a>
+  <a href="https://github.com/bennidict23/Datum-4B"><img src="https://img.shields.io/github/stars/bennidict23/Datum-4B" alt="stars"></a>
+  <a href="https://huggingface.co/datasets/benni23/Datum-LIBERO"><img src="https://img.shields.io/badge/-dataset-yellow" alt="Dataset"></a>
+  <a href="https://github.com/bennidict23/Datum-4B#checkpoints"><img src="https://img.shields.io/badge/-models-yellow" alt="Models"></a>
+
 - Training Reasoning Models in Simulation to Natively Use Real Robots — *PEAR trains a 27B reasoning model with robot-use reinforcement learning entirely in simulation, without demonstrations; the model directly proposes end-effector poses through an inverse-kinematics/controller interface. Reports 74.4% on LIBERO and 60% success across 30 real dual-arm trials, with no measurable degradation on nine general-capability benchmarks.*
   <a href="https://arxiv.org/abs/2611.18562"><img src="https://img.shields.io/badge/arxiv-2611.18562-silver" alt="Paper"></a>
   <a href="https://github.com/mit-han-lab/pear"><img src="https://img.shields.io/badge/-github-teal?logo=github" alt="github"></a>
