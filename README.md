@@ -616,6 +616,11 @@ Related system-level memory and learning mechanisms: [PhyAgentOS, ABot-Claw, and
 
 ### Embodied Agent Operating Systems and Runtimes
 
+- StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents — *Computes which requests a moving arm can still complete while the language model is answering and steers to keep them reachable. In 112 simulated Fetch scenarios with spoken corrections to a full-duplex model, the final request stays reachable 0.78 s longer than when following the latest command.*
+  <a href="https://arxiv.org/abs/2612.37232"><img src="https://img.shields.io/badge/arxiv-2612.37232-silver" alt="Paper"></a>
+  <a href="https://github.com/mikamikasuki/StreamingRUA"><img src="https://img.shields.io/badge/-github-teal?logo=github" alt="github"></a>
+  <a href="https://github.com/mikamikasuki/StreamingRUA"><img src="https://img.shields.io/github/stars/mikamikasuki/StreamingRUA" alt="stars"></a>
+
 - Just Because You're Too Late: How Physics Shapes the Value of Information in Streaming Robot-Use Agents — *Models how ongoing motion changes which goals remain reachable when a streamed correction arrives. The companion code provides a physical-choice-tree solver, replayable handoff traces and MuJoCo manipulation experiments.*
   <a href="https://doi.org/10.5281/zenodo.25306657"><img src="https://img.shields.io/badge/zenodo-25306657-silver" alt="Paper"></a>
   <a href="https://github.com/mikamikasuki/StreamingRUA"><img src="https://img.shields.io/badge/-github-teal?logo=github" alt="github"></a>
