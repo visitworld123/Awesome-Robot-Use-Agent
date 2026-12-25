@@ -1195,6 +1195,12 @@ Related learned-policy methods that preserve language interfaces or reduce adapt
 
 ### Infrastructure and Benchmarks
 
+- WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World? — *A real-world benchmark in which seven frontier models (GPT, Claude and Gemini) control a bimanual robot with two five-fingered hands through one shared harness: each decision gives three camera images and a text state report, and the model answers with tool calls that locate points, move the arms and shape the hands. Across 33 tasks and 4,305 trials, each scored step by step by a human judge against a rubric, the best model succeeds in 45.2% of its trials with the full harness; ablations remove depth perception, calibration and the hand posture library. The harness also runs in MuJoCo.*
+  <a href="https://arxiv.org/abs/2612.40532"><img src="https://img.shields.io/badge/arxiv-2612.40532-silver" alt="Paper"></a>
+  <a href="https://worldengine.ai/wedex/"><img src="https://img.shields.io/badge/-project-blue" alt="Project"></a>
+  <a href="https://github.com/worldEngineDev/WEDex-Harness"><img src="https://img.shields.io/badge/-github-teal?logo=github" alt="github"></a>
+  <a href="https://github.com/worldEngineDev/WEDex-Harness"><img src="https://img.shields.io/github/stars/worldEngineDev/WEDex-Harness" alt="stars"></a>
+
 - Talk to Act: A Synthetic Multi-Turn Dialogue Benchmark for Human Intent Extraction and Action Planning in Robotics — *A synthetic dialogue benchmark casts robotic intent extraction and planning as structured tool calls, evaluating open-weight models from 270M to 8B parameters without task-specific fine-tuning; measures conversational interpretation rather than executed robot control.*
   <a href="https://arxiv.org/abs/2611.17549"><img src="https://img.shields.io/badge/arxiv-2611.17549-silver" alt="Paper"></a>
 
