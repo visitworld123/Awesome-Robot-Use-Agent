@@ -1195,6 +1195,11 @@ Related learned-policy methods that preserve language interfaces or reduce adapt
 
 ### Infrastructure and Benchmarks
 
+- itwalks: A Printable Robot Dog That Agents Can Redesign and Steer — *An open quadruped with twelve hobby servos whose ESP32 program takes short JSON messages from an agent over WiFi or USB; an agent skill edits the parametric body, searches a gait in MuJoCo and examines it in randomized worlds. Evaluation is in simulation.*
+  <a href="https://abdumutalipabay0.github.io/itwalks/"><img src="https://img.shields.io/badge/-project-blue" alt="Project"></a>
+  <a href="https://github.com/abdumutalipabay0/itwalks"><img src="https://img.shields.io/badge/-github-teal?logo=github" alt="github"></a>
+  <a href="https://github.com/abdumutalipabay0/itwalks"><img src="https://img.shields.io/github/stars/abdumutalipabay0/itwalks" alt="stars"></a>
+
 - Talk to Act: A Synthetic Multi-Turn Dialogue Benchmark for Human Intent Extraction and Action Planning in Robotics — *A synthetic dialogue benchmark casts robotic intent extraction and planning as structured tool calls, evaluating open-weight models from 270M to 8B parameters without task-specific fine-tuning; measures conversational interpretation rather than executed robot control.*
   <a href="https://arxiv.org/abs/2611.17549"><img src="https://img.shields.io/badge/arxiv-2611.17549-silver" alt="Paper"></a>
 
