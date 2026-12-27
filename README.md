@@ -42,6 +42,12 @@ General-purpose models operating robots through reusable harnesses, tools, and v
   <a href="https://huggingface.co/datasets/benni23/Datum-LIBERO"><img src="https://img.shields.io/badge/-dataset-yellow" alt="Dataset"></a>
   <a href="https://github.com/bennidict23/Datum-4B#checkpoints"><img src="https://img.shields.io/badge/-models-yellow" alt="Models"></a>
 
+- AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning — *Post-trains an open 27B VLM into a robot-use agent: SFT on teacher demonstrations collected with a complementary perception-and-execution toolset and random tool dropout, then reflective fine-tuning (ReF²T), where an audit agent locates the decision turn that caused each failure and writes a reflection that guides a corrected retry from that turn. Reports 80.9% on LIBERO-PRO, and transfers from single-arm simulation training to real single-arm and bimanual robots with unseen objects and tasks.*
+  <a href="https://arxiv.org/abs/2612.31345"><img src="https://img.shields.io/badge/arxiv-2612.31345-silver" alt="Paper"></a>
+  <a href="https://auro-rua.github.io/"><img src="https://img.shields.io/badge/-project-blue" alt="Project"></a>
+  <a href="https://github.com/ruili3/auro-rua"><img src="https://img.shields.io/badge/-github-teal?logo=github" alt="github"></a>
+  <a href="https://github.com/ruili3/auro-rua"><img src="https://img.shields.io/github/stars/ruili3/auro-rua" alt="stars"></a>
+
 - Training Reasoning Models in Simulation to Natively Use Real Robots — *PEAR trains a 27B reasoning model with robot-use reinforcement learning entirely in simulation, without demonstrations; the model directly proposes end-effector poses through an inverse-kinematics/controller interface. Reports 74.4% on LIBERO and 60% success across 30 real dual-arm trials, with no measurable degradation on nine general-capability benchmarks.*
   <a href="https://arxiv.org/abs/2611.18562"><img src="https://img.shields.io/badge/arxiv-2611.18562-silver" alt="Paper"></a>
   <a href="https://github.com/mit-han-lab/pear"><img src="https://img.shields.io/badge/-github-teal?logo=github" alt="github"></a>
